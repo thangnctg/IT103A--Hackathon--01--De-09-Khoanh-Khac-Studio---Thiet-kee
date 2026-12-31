@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+<body>
+  <div class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Cine<span>Sao</span></a>
+      <div class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a class="active" href="index.html">Trang chủ</a></li>
+          <li><a href="index.html#dang-chieu">Đang chiếu</a></li>
+          <li><a href="index.html#lich-chieu">Lịch chiếu</a></li>
+          <li><a href="dat-ve.html">Đặt vé</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-primary" href="dat-ve.html">Đặt vé ngay</a>
+    </div>
+  </div>
+
+  <div> <!-- doi thanh main -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Khởi chiếu 20/12</p>
+          <h1>Hành Trình Sao Băng</h1>
+          <p class="hero-sub">Hai phi hành gia trẻ đuổi theo một ngôi sao băng để cứu Trái Đất. Bom tấn mùa đông, có bản IMAX.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="dat-ve.html">Đặt vé</a>
+            <a class="btn btn-ghost" href="#lich-chieu">Xem lịch chiếu</a>
+          </div>
+        </div>
+        <img class="hero-img" src="images/hero.jpg" alt="Cảnh phim Hành Trình Sao Băng" width="640" height="400">
+      </div>
+    </section>
+
+    <div class="container layout">
+      <div class="content">
+        <section id="dang-chieu">
+          <h1 class="section-title">Phim đang chiếu</h1>
+          <div class="movie-list">
+          <article class="movie-card">
+            <div class="poster">
+              <img src="images/phim-1.jpg" width="400" height="600">
+              <span class="age">T13</span>
+              <span class="ribbon">HOT</span>
+            </div>
+            <div class="movie-body">
+              <h4>Hành Trình Sao Băng</h4>
+              <div class="movie-meta">
+                <span>128 phút</span>
+                <span>Phiêu lưu</span>
+              </div>
+              <a class="btn btn-primary" href="dat-ve.html">Đặt vé</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="poster">
+              <img src="images/phim-2.jpg" width="400" height="600">
+              <span class="age">P</span>
+            </div>
+            <div class="movie-body">
+              <h4>Biệt Đội Mèo Mun</h4>
+              <div class="movie-meta">
+                <span>95 phút</span>
+                <span>Hoạt hình</span>
+              </div>
+              <a class="btn btn-primary" href="dat-ve.html">Đặt vé</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="poster">
+              <img src="images/phim-3.jpg" width="400" height="600">
+              <span class="age">T18</span>
+            </div>
+            <div class="movie-body">
+              <h4>Căn Nhà Bí Ẩn</h4>
+              <div class="movie-meta">
+                <span>110 phút</span>
+                <span>Kinh dị</span>
+              </div>
+              <a class="btn btn-primary" href="dat-ve.html">Đặt vé</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="poster">
+              <img src="images/phim-4.jpg" width="400" height="600">
+              <span class="age">T13</span>
+            </div>
+            <div class="movie-body">
+              <h4>Mùa Hè Ở Hội An</h4>
+              <div class="movie-meta">
+                <span>105 phút</span>
+                <span>Tình cảm</span>
+              </div>
+              <a class="btn btn-primary" href="dat-ve.html">Đặt vé</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="poster">
+              <img src="images/phim-5.jpg" width="400" height="600">
+              <span class="age">T16</span>
+            </div>
+            <div class="movie-body">
+              <h4>Tốc Độ Bão Cát</h4>
+              <div class="movie-meta">
+                <span>122 phút</span>
+                <span>Hành động</span>
+              </div>
+              <a class="btn btn-primary" href="dat-ve.html">Đặt vé</a>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="poster">
+              <img src="images/phim-6.jpg" width="400" height="600">
+              <span class="age">T13</span>
+            </div>
+            <div class="movie-body">
+              <h4>Thành Phố Robot</h4>
+              <div class="movie-meta">
+                <span>118 phút</span>
+                <span>Viễn tưởng</span>
+              </div>
+              <a class="btn btn-primary" href="dat-ve.html">Đặt vé</a>
+            </div>
+          </article>
+          </div>
+        </section>
+
+        <section id="lich-chieu">
+          <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Lịch chiếu hôm nay" và bảng lịch chiếu -->
+        </section>
+      </div>
+
+      <div class="sidebar"> <!-- doi thanh aside -->
+        <section class="promo">
+          <h2>Ưu đãi tuần này</h2>
+          <ul>
+            <li>Thứ Ba: vé đồng giá 50.000đ</li>
+            <li>Học sinh, sinh viên giảm 20%</li>
+            <li>Combo bắp nước chỉ 69.000đ</li>
+          </ul>
+        </section>
+        <!-- HOAN_THIEN (Mục 4.3): form đăng ký nhận lịch chiếu -->
+      </div>
+    </div>
+  </div>
+
+  <div class="site-footer"> <!-- doi thanh footer -->
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>CineSao</h4>
+        <p>Rạp chiếu phim 6 phòng, âm thanh Dolby Atmos.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Liên hệ</h4>
+        <p>25 Lý Thường Kiệt, Hà Nội<br>Hotline: 1900 6868</p>
+      </div>
+      <div class="footer-col">
+        <h4>Theo dõi</h4>
+        <p><a href="https://www.facebook.com/cinesao">Facebook CineSao</a></p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 CineSao. Giờ mở cửa 8:00–23:30.</p>
+  </div>
+</body>
+</html>
